@@ -1,0 +1,5 @@
+Rank icons used on nametags (rank_icons.json):
+- wrench, person-military-pointing, zap (bolt), youtube: Font Awesome Free 6 by Fonticons, Inc.
+  https://fontawesome.com - icons licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+  The YouTube logo is a trademark of Google LLC.
+- sparkle (creator ranks), hyper-rank-logo (Hyper): bloxd's own rank icons, from the game's files; they belong to their owners.

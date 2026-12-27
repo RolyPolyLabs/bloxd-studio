@@ -1,0 +1,4 @@
+The interface icons come from Blender 5.0 (https://www.blender.org), drawn by Andrzej Ambroz and other Blender contributors.
+Blender is free software under the GNU General Public License, version 3 or later: https://www.gnu.org/licenses/gpl-3.0.html
+The interface font is Inter, copyright 2020 The Inter Project Authors (https://github.com/rsms/inter), under the SIL Open Font License 1.1: https://openfontlicense.org
+Bloxd Studio is not made or endorsed by the Blender Foundation.

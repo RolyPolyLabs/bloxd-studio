@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bloxd Studio</title><meta name="description" content="Animate Bloxd players, mobs and recordings in your browser."><link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-hycSFw6u.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DBrxce_L.css">
+</head>
+<body>
+<div id="app" class="loading">
+<header id="top"></header>
+<main id="stage">
+  <canvas id="view" aria-label="3D view"></canvas>
+  <div id="vhead"></div><div id="modal" hidden></div><div id="tools" role="toolbar" aria-label="Tools"></div><div id="vtext"></div><div id="nav"><canvas id="axes" width="160" height="160" aria-label="View direction"></canvas></div>
+  <div id="nregion"><div id="nbody"></div><div id="ntabs" role="tablist" aria-orientation="vertical" aria-label="Sidebar"></div></div>
+  <p id="hint"></p><ul id="kills"></ul><div id="notes"></div><p id="fatal" role="alert" hidden></p>
+  <div id="status" role="status"><span id="status-text">Loading the studio</span><div><i id="status-bar"></i></div><button id="stop" class="op" hidden>Stop</button></div>
+  <div id="hud" hidden><div id="hud-cross"></div><div id="hud-bag" hidden></div><div id="hud-name"></div><div id="hud-bar"></div><p>W A S D walk, double-tap W runs, Space jumps, F flies, Shift crouches, E blocks, Esc leaves</p></div>
+</main>
+<aside id="right"><div class="edge x" id="edge-right"></div><div id="outliner"><div id="ohead"></div><div id="olist"></div></div><div class="edge y" id="edge-props"></div><div id="props"><div id="ptabs" role="tablist" aria-orientation="vertical" aria-label="Properties"></div><div id="pmain"><div id="phead"></div><div id="pbody"></div></div></div></aside>
+<footer id="time"><div class="edge y" id="edge-time"></div><div id="thead"></div><div id="ehead" hidden></div><div id="timeline-box"><canvas id="timeline" aria-label="Timeline"></canvas></div></footer>
+<div id="foot"><span id="foot-tip"></span><span class="grow"></span><span id="fps"></span></div>
+</div>
+<dialog id="keys"><h2>Shortcuts</h2><dl>
+<dt>Click, Shift+click</dt><dd>Select, add to the selection (again lets it go)</dd><dt>Drag, or B then drag</dt><dd>Box select (Shift adds, Ctrl takes away)</dd><dt>A, Alt+A, Ctrl+I</dt><dd>Select all, none, the others</dd><dt>Tab, or double-click a body part</dt><dd>Pose Mode</dd><dt>Middle drag, or Alt+drag</dt><dd>Orbit (Shift slides, Ctrl zooms)</dd><dt>Right drag + W A S D Q E</dt><dd>Fly (Shift is faster)</dd><dt>G, R, S</dt><dd>Move, rotate, scale: X Y Z locks an axis, numbers set the amount, click keeps it, right-click cancels</dd><dt>Alt+G, Alt+R, Alt+S</dt><dd>Clear location, rotation, scale</dd><dt>N, T</dt><dd>Show or hide the sidebar, the toolbar</dd><dt>Shift+A</dt><dd>Add something</dd><dt>Space</dt><dd>Play or pause</dd><dt>Left, Right (Shift: 10)</dt><dd>One frame back or on</dd><dt>Up, Down</dt><dd>Next or previous key</dd><dt>I, Alt+I, K</dt><dd>Key what’s selected, delete those keys, key the whole pose</dd><dt>I over a field, button or choice</dt><dd>Key just that (right-click works too)</dd><dt>Shift+I</dt><dd>Key a setting: armour, held item, clothes and more</dd><dt>Ctrl+C, Ctrl+V</dt><dd>Copy and paste selected keys</dd><dt>Ctrl+Z, Ctrl+Y or Ctrl+Shift+Z</dt><dd>Undo, redo</dd><dt>Shift+D</dt><dd>Copy and move</dd><dt>X or Delete</dt><dd>Delete what’s selected, or keys when the mouse is over the timeline</dd><dt>H, Alt+H</dt><dd>Hide the selected thing, show everything</dd><dt>Ctrl+M</dt><dd>Mirror the pose</dd><dt>Numpad . or F, Home</dt><dd>Look at the selected thing, at everything</dd><dt>Numpad 0 or C</dt><dd>Look through the camera</dd><dt>Numpad 1, 3, 7</dt><dd>Look from the front, the right, the top</dd><dt>F12, Ctrl+F12</dt><dd>Save a picture, make the video</dd><dt>Shift+B, P</dt><dd>Place blocks, Play Mode</dd><dt>[ ] and 1 to 0</dt><dd>Brush size, hotbar slot</dd></dl><p>Drag a number sideways to change it, or click it to type. On the timeline: drag keys to move them, drag a box to select, Shift-click to add, wheel to zoom, right-drag to slide.</p><button id="keys-close" class="op go">Close</button></dialog>
+</body>
+</html>
