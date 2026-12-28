@@ -10,6 +10,10 @@ This does not limit any rights GitHub's Terms of Service give to its users,
 such as viewing and forking this repository on GitHub.
 
 Not covered, because they belong to others:
-- Bloxd's textures, models, sounds and other game data belong to their makers.
+- Bloxd's textures, models, skins, sounds, animations and other game data belong
+  to bloxd's makers.
+- The parts rewritten from bloxd's own code, such as the Low, High and Ultra
+  shaders, the way mobs move, the nametag style and the easing curves: RolyPolyLabs
+  claims no rights in what comes from bloxd.
 - three.js (MIT), mediabunny (MPL-2.0) and any other third-party software or
   fonts stay under their own licenses.
