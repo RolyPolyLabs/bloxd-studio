@@ -1,0 +1,15 @@
+Copyright (c) 2026 RolyPolyLabs. All rights reserved.
+
+This covers the original parts of Bloxd Studio: its code, interface, layout
+and styling. You may use the studio at
+https://rolypolylabs.github.io/bloxd-studio/ and share what you make with it.
+You may not rehost, rebrand or redistribute the studio, or publish changed
+versions of it, without written permission from RolyPolyLabs.
+
+This does not limit any rights GitHub's Terms of Service give to its users,
+such as viewing and forking this repository on GitHub.
+
+Not covered, because they belong to others:
+- Bloxd's textures, models, sounds and other game data belong to their makers.
+- three.js (MIT), mediabunny (MPL-2.0) and any other third-party software or
+  fonts stay under their own licenses.
